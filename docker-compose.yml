@@ -1,0 +1,23 @@
+services:
+  vendor-scope:
+    build: .
+    ports:
+      - "${PORT:-8080}:8080"
+    environment:
+      NODE_ENV: production
+      PORT: 8080
+      MOCK_RESEARCH_API: "${MOCK_RESEARCH_API:-true}"
+      APP_ACCESS_CODE_HASH: "${APP_ACCESS_CODE_HASH}"
+      SESSION_SECRET: "${SESSION_SECRET:-docker-dev-session-secret-change-me}"
+      INTERNAL_TASK_SECRET: "${INTERNAL_TASK_SECRET:-docker-internal-secret}"
+      INTERNAL_TASK_BASE_URL: "http://127.0.0.1:8080"
+      APP_URL: "${APP_URL:-http://localhost:8080}"
+      TASK_QUEUE_PROVIDER: local
+      COOKIE_SECURE: "${COOKIE_SECURE:-false}"
+      LOG_LEVEL: info
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 25s

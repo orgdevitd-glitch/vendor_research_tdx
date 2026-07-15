@@ -1,0 +1,61 @@
+@layer components {
+  .vs-input {
+    height: 3.25rem;
+    width: 100%;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--black-12);
+    background: var(--color-white);
+    padding: 0 1rem;
+    font-size: var(--text-base);
+    color: var(--foreground);
+    transition-property: border-color, box-shadow;
+    transition-duration: var(--duration-base);
+    transition-timing-function: var(--ease-out);
+  }
+
+  .vs-input::placeholder {
+    color: var(--black-40);
+  }
+
+  .vs-input:hover:not(:disabled):not(:focus-visible) {
+    border-color: var(--black-18);
+  }
+
+  .vs-input:focus-visible {
+    outline: none;
+    border-color: var(--color-black);
+    box-shadow: var(--focus-ring);
+  }
+
+  .vs-input[aria-invalid='true'] {
+    border-color: var(--color-danger);
+  }
+
+  .vs-divider {
+    height: 1px;
+    background: var(--black-08);
+    border: none;
+  }
+
+  .vs-section-label {
+    font-size: var(--text-xs);
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .vs-yellow-marker {
+    width: 3px;
+    background: var(--color-yellow);
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+
+  .vs-grid-bg {
+    background-image:
+      linear-gradient(var(--black-03) 1px, transparent 1px),
+      linear-gradient(90deg, var(--black-03) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}

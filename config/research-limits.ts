@@ -1,0 +1,32 @@
+/** Limits for research request payloads and pipeline behaviour. */
+export const MAX_CATEGORIES = 5;
+export const MAX_BRANDS = 10;
+export const MAX_COMPETITORS = 10;
+export const MAX_PRIORITY_SOURCES = 10;
+export const MAX_ADDITIONAL_CONTEXT = 5000;
+export const MAX_ACTIVE_PER_SESSION = 2;
+
+export const SEARCH_DIRECTIONS_MIN = 6;
+export const SEARCH_DIRECTIONS_MAX = 10;
+export const RESULTS_PER_QUERY = 10;
+
+export const PUBLIC_TOKEN_BYTES = 32;
+export const SESSION_TTL_HOURS_DEFAULT = 8;
+export const RETRY_DELAYS_MS = [30_000, 120_000, 600_000] as const;
+export const MAX_PIPELINE_ATTEMPTS = 3;
+
+export const researchLimits = {
+  MAX_CATEGORIES,
+  MAX_BRANDS,
+  MAX_COMPETITORS,
+  MAX_PRIORITY_SOURCES,
+  MAX_ADDITIONAL_CONTEXT,
+  MAX_ACTIVE_PER_SESSION,
+  SEARCH_DIRECTIONS_MIN,
+  SEARCH_DIRECTIONS_MAX,
+  RESULTS_PER_QUERY,
+  PUBLIC_TOKEN_BYTES,
+  SESSION_TTL_HOURS_DEFAULT,
+  RETRY_DELAYS_MS,
+  MAX_PIPELINE_ATTEMPTS,
+} as const;

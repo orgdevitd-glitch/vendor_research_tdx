@@ -1,0 +1,67 @@
+:root {
+  /* Core palette */
+  --color-white: #ffffff;
+  --color-black: #010101;
+  --color-yellow: #f8bc03;
+  --color-danger: #e5484d;
+
+  /* Black alpha scale */
+  --black-02: rgba(1, 1, 1, 0.02);
+  --black-03: rgba(1, 1, 1, 0.03);
+  --black-05: rgba(1, 1, 1, 0.05);
+  --black-08: rgba(1, 1, 1, 0.08);
+  --black-12: rgba(1, 1, 1, 0.12);
+  --black-18: rgba(1, 1, 1, 0.18);
+  --black-40: rgba(1, 1, 1, 0.4);
+  --black-58: rgba(1, 1, 1, 0.58);
+  --black-72: rgba(1, 1, 1, 0.72);
+
+  /* Yellow alpha scale */
+  --yellow-08: rgba(248, 188, 3, 0.08);
+  --yellow-12: rgba(248, 188, 3, 0.12);
+  --yellow-18: rgba(248, 188, 3, 0.18);
+  --yellow-30: rgba(248, 188, 3, 0.3);
+
+  /* Semantic aliases */
+  --background: var(--color-white);
+  --foreground: var(--color-black);
+  --surface: var(--color-white);
+  --surface-subtle: var(--black-02);
+  --muted: var(--black-58);
+  --muted-foreground: var(--black-58);
+  --border: var(--black-12);
+  --border-strong: var(--black-18);
+  --accent: var(--color-yellow);
+  --accent-foreground: var(--color-black);
+  --danger: var(--color-danger);
+  --ring: var(--yellow-30);
+
+  /* Layout */
+  --layout-max: 1440px;
+  --layout-gutter: clamp(1rem, 3vw, 4rem);
+  --rail-width: clamp(260px, 24vw, 340px);
+  --content-max: min(900px, 100%);
+  --header-height: 68px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+
+  /* Shadows */
+  --shadow-raised:
+    0 1px 2px rgba(1, 1, 1, 0.04),
+    0 8px 24px rgba(1, 1, 1, 0.06);
+  --shadow-popover:
+    0 12px 40px rgba(1, 1, 1, 0.12),
+    0 2px 8px rgba(1, 1, 1, 0.06);
+
+  /* Focus */
+  --focus-ring: 0 0 0 3px var(--yellow-30);
+
+  /* Z-index */
+  --z-header: 50;
+  --z-sticky: 40;
+  --z-overlay: 100;
+}
